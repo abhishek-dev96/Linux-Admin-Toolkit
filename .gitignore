@@ -1,0 +1,6 @@
+backups/
+restored/
+logs/
+reports/
+*.tar.gz
+*.log
