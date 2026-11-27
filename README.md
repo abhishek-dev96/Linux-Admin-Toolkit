@@ -67,3 +67,22 @@ This project demonstrates practical knowledge
 of Linux administration, shell scripting,
 system monitoring, backup automation,
 and data recovery.
+## Project Demonstration
+
+### 1. Main Menu
+![Main Menu](screenshots/12_main-menu.png)
+
+### 2. System Monitoring
+![System Monitoring](screenshots/13_system-monitoring.png)
+
+### 3. System Report
+![System Report](screenshots/14_system-report.png)
+
+### 4. Backup Creation
+![Backup Creation](screenshots/15_backup-creation.png)
+
+### 5. Backup Restoration
+![Backup Restoration](screenshots/16_backup-restoration.png)
+
+### 6. Backup and Restore Logs
+![Backup and Restore Logs](screenshots/17_backup-restore-logs.png)
